@@ -1,10 +1,9 @@
 
-# 🎉 Ending: A New Spark
+# 🎉 Ending: DELUSION
 
-You fire — and the shot lands true. A chain reaction erupts inside the station. You pull away just in time.
+You were hesitant on if the person over the radio was telling the truth. You decided that the best option was to stay in the bunker with the life supply of canned food, and your volleyball that you painted a face onto
 
-The battle station explodes in a brilliant blaze of light. The Dominion has lost its ultimate weapon.
+This lasts another few years until you start losing your sanity without even realizing
 
-Back at base, the rebels cheer. The cloaked woman smiles. The Spark is alive… and the fight has only begun.
 
-> ⭐ You’ve sparked a rebellion.
+> ⭐ You spent the rest of your life inside of the bunker, without eve resurfacing to see the world again

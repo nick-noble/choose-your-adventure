@@ -1,12 +1,12 @@
 
-# 🚀 Scene 5A: To the Rebellion
+# 🚀 Scene 5A: THAT WAS CLOSE
 
-You and Old Ken find a rogue pilot and his hairy co-pilot at a grimy spaceport. They agree to fly you off-world — for a price.
+In a near miss, the figure didn't quite get you. You were able to take a couple steps back and push over the old vending machine that the store had in the front.
 
-As Dominion forces close in, you escape in their modified freighter, barely dodging laser fire.
+You realize that the figure maintained the same dexterity as a normal human. Nobody knew the extent of the military grade weapons in the world, but nobody would've assumed that they would have mind altering chemicals.
 
-> “Hang on, kid!” the pilot shouts. “Next stop: rebel command.”
+Now that you know the possible dangers outside, what should you do
 
-- 🌌 [Head straight to the rebellion with the droid and its data](./scene6A.md)
+- 🌌 [Keep cautiously exploring](./scene6A.md)
 
-- 🛰️ [Intercept a Dominion transmission — the cloaked woman is being held on the battle station!](./scene6B.md)
+- 🛰️ [Go back to the bunker, and wait to see if there is another radio transmission](./scene6B.md)

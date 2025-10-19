@@ -11,6 +11,6 @@ What do you do?
 
 - 🛠️ [Assume that the person over the radio is lying, and stay in your bunker](./scene10B.md)
 
-- 🙈 [Go up to the surface and take a look around](./scene2B.md)
+- 🙈 [Go up to the surface and take a look around](./scene2A.md)
 
 

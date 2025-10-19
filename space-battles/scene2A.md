@@ -1,14 +1,15 @@
 
-# 📡 Scene 2A: The Hidden Message
+# 📡 Scene 2A: THE WASTELAND
 
-You tinker with the droid and unlock the full message. A cloaked woman pleads for help from someone named *Old Ken Benobi*, who supposedly lives nearby in the canyons.
+Although you had some doubts about what the man on the radio said, you still worked the courage up to open the hatch and look outside
 
-> "This must be the old hermit people whisper about," you think to yourself.
+The air still had a must to it, but there was no burning sensation so you assume that the man was telling the truth.
+
+Now that you know that there is still life on earth, you start wondering about the possible dangers that could be out there
+
 
 What now?
 
-- 🏜️ [Sneak out to find the hermit yourself](./scene3A.md)
+- 🏜️ [Head out and start exploring right away](./scene3A.md)
 
-- 🤝 [Wait for nightfall and ask a friend to come with you](./scene3B.md)
-
-- 🚔 [Report this to the local authorities](./scene3C.md)
+- 🤝 [Wait for nightfall and then head out and explore](./scene3B.md)

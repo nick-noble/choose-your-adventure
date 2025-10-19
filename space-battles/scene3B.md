@@ -1,14 +1,17 @@
 
-# 🤝 Scene 3B: Bring a Friend
+# 🤝 Scene 3B: MUTANTS?
 
-You convince your best friend — a wisecracking pilot-in-training — to sneak out with you. Together, you head toward the canyon in search of the mysterious *Old Ken*.
+You decided to wait until night time before going out, hoping that it would be safer, since it would be harder for anything to see you.
 
-Along the way, you're ambushed by cloaked scavengers! They surround you with stun rods.
+You leave the bunker, and enter the nearby city, making sure you hug the sides of the buildings as you walk along them. You have a small flashlight with you for when you enter the stores to explore.
 
-What do you do?
+As you are walking down the streets you hear an unnatural noise which sounds like shrieking. You see a figure that looks like a human blitz across the street into a store at least twice as fast as a human could.
 
-- 💥 [Try to fight your way out](./scene4C.md)
+How do you respond to this
 
-- 📣 [Call out for help — maybe Old Ken is nearby](./scene4D.md)
 
-- 🕳️ [Use the rocks to slip away and regroup](./scene4E.md)
+- 💥 [Hide in a store until morning](./scene4C.md)
+
+- 📣 [Turn around and go back to the bunker](./scene4D.md)
+
+- 🕳️ [For some unknown reason you continue to push on](./scene4E.md)

@@ -1,14 +1,14 @@
 
-# Space Battles - Episode IV: A New Spark
+# THE AFTERMATH
 
 ## 🎬 Opening Crawl
 
-### EPISODE IV: A NEW SPARK
+### POST APOCALYPSE
 
-It is a time of rebellion. Scattered freedom fighters wage a desperate war against a tyrannical Galactic Dominion that rules the stars with an iron grip.
+3 Years ago the entire world was at war with one another. Nobody understood how powerful the nuclear weapons that some countries possesed were. Before anyone realized, it was too late
 
-In a daring strike, the rebels have acquired secret plans to the Dominion’s ultimate weapon — a moon-sized battle station with the power to destroy entire planets.
+The entire world was set ablaze, and to your knowledge the world was now a wasteland.
 
-Pursued by Dominion warships, a lone diplomatic cruiser races home, carrying hope for the galaxy… and destiny for a farm boy on a forgotten desert world.
+You thought that the rest of mankind was basically extinct, outside of the other supersticious individuals who had an underground shelter with years worth of provisions...
 
-- 🚀 [Begin your journey](./scene1.md)
+-  [Begin your journey](./scene1.md)

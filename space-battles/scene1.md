@@ -1,18 +1,16 @@
 
-# 🌵 Scene 1: The Desert World
+#  Scene 1: The First Sign Of Life
 
-You are a restless teen living on a dry, isolated planet, helping your aunt and uncle run a moisture farm. You've always dreamed of more — of flying, of fighting, of being something greater.
+Every single day since the warheads dropped, you have been going through the radio channels in hope to find someone else out there. Every single day for 3 years you haven't gotten anything besides static
 
-Today, while cleaning a dusty old helper droid, you stumble on a hidden recording…
+You turn on your radio today, and you hear someone who claims to be military, he says
 
-> 💬 “Help me, wise traveler… you’re my only hope…”
+> 💬 “If anyone is out there, we have found that the radiation levels on the surface are within safe levels”
 
 What do you do?
 
-- 🛠️ [Play the full message and try to find out who the woman is](./scene2A.md)
+- 🛠️ [Assume that the person over the radio is lying, and stay in your bunker](./scene10B.md)
 
-- 🙈 [Ignore it — probably just a glitch](./scene2B.md)
-
-- 🧓 [Tell your uncle — maybe he’ll know what to do](./scene2C.md)
+- 🙈 [Go up to the surface and take a look around](./scene2B.md)
 
 
